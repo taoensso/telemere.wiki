@@ -202,9 +202,10 @@ For more complex cases, or for handlers that you want to make available for use 
          ;; see `add-handler!` for full list of possible opts
          default-dispatch-opts
          {:min-level  :info
-          :rate-limit [[1 (enc/msecs :min 1)]]}]
+          :rate-limit [[1 1000]]}]
 
-     (with-meta handler-fn default-dispatch-opts))))
+     (with-meta handler-fn
+       {:dispatch-opts default-dispatch-opts}))))
 ```
 
 - See [`help:signal-content`](https://cljdoc.org/d/com.taoensso/telemere/CURRENT/api/taoensso.telemere#help:signal-content) for signal map content.

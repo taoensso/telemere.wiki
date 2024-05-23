@@ -22,13 +22,13 @@ See section [4-Handlers](./4-Handlers).
 
 # Interop
 
-## clojure.tools.logging
+## tools.logging
 
-[`clojure.tools.logging`](https://github.com/clojure/tools.logging) can use Telemere as its logging implementation.
+[`tools.logging`](https://github.com/clojure/tools.logging) can use Telemere as its logging implementation (backend).
 
 To do this:
 
-1. Ensure that you have the `clojure.tools.logging` dependency, and
+1. Ensure that you have the `tools.logging` dependency, and
 2. Call [`tools-logging->telemere!`](https://cljdoc.org/d/com.taoensso/telemere/CURRENT/api/taoensso.telemere.tools-logging#tools-logging-%3Etelemere!), or set the relevant environmental config as described in its docstring.
 
 Verify successful intake with [`check-intakes`](https://cljdoc.org/d/com.taoensso/telemere/CURRENT/api/taoensso.telemere#check-intakes):
@@ -45,9 +45,11 @@ Verify successful intake with [`check-intakes`](https://cljdoc.org/d/com.taoenss
 To do this, ensure that you have the following dependencies:
 
 ```clojure
-[org.slf4j/slf4j-api          "x.y.z"] ; >= 2.0.0
+[org.slf4j/slf4j-api          "x.y.z"] ; >= 2.0.0 only!
 [com.taoensso/slf4j-telemere  "x.y.z"]
 ```
+
+> Telemere needs SLF4J API **version 2 or newer**. If you're seeing `Failed to load class "org.slf4j.impl.StaticLoggerBinder"` it could be that your project is importing the older v1 API, check with `lein deps :tree` or equivalent.
 
 When `com.taoensso/slf4j-telemere` is on your classpath AND no other SLF4J backends are, SLF4J will direct all its logging calls to Telemere.
 

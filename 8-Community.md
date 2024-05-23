@@ -8,13 +8,13 @@ If there's demand, additional stuff can then be authored by Telemere's *communit
 - Handler utils (formatters, etc.)
 - Middleware
 - Tutorials / demos / etc.
-- Anything else relevant :-)
+- Anything else relevant - **[gists](https://gist.github.com/) are fine too**!
 
 If you spot issues with any linked resources, please **contact the relevant authors** to let them know! Thank you! 🙏
 
-| Contributor                                    | Link                                                              | Description                                                   |
-| :--------------------------------------------- | :---------------------------------------------------------------- | :------------------------------------------------------------ |
-| [@ptaoussanis](https://github.com/ptaoussanis) | [Official Slack channel](https://www.taoensso.com/telemere/slack) | For questions, support, etc.                                  |
-| [@ptaoussanis](https://github.com/ptaoussanis) | [GitHub issues](https://github.com/taoensso/telemere/issues)      | For questions, support, bug reports, PRs, etc.                |
-| _                                              | _                                                                 | Your link here? [PRs](../wiki#contributions-welcome) welcome! |
-| [@username](https://github.com/username)       | [Project](https://github.com/username/project)                    | Short description of resource                                 |
+| Date       | Link                                                              | Description                                                      |
+| :--------- | :---------------------------------------------------------------- | :--------------------------------------------------------------- |
+| -          | [Official Slack channel](https://www.taoensso.com/telemere/slack) | For questions, support, etc.                                     |
+| -          | [GitHub issues](https://github.com/taoensso/telemere/issues)      | For questions, support, bug reports, PRs, etc.                   |
+| 2024-06-12 | [YouTube](https://www.youtube.com/watch?v=uyApiNg6h7Y)            | Los Angeles Clojure Users Group - collaborative learning session |
+| -          | -                                                                 | Your link here? [PRs](../wiki#contributions-welcome) welcome!    |

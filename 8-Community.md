@@ -1,20 +1,25 @@
-My plan is for Telemere to offer a **stable core of limited scope**.
+My plan is for Telemere to offer a **stable core of limited scope**, and leave it to the **community** to author additional stuff like handlers, middleware, and utils.
 
-If there's demand, additional stuff can then be authored by Telemere's *community*.
+**PRs very welcome** to add links to this page!
 
-**PRs very welcome** to add links to this page for:
+If you spot issues with any linked resources, please **contact the relevant authors** to let them know! Thank you! 🙏 - [Peter](https://www.taoensso.com)
 
-- Handler libraries or examples (see [Writing handlers](./4-Handlers#writing-handlers))
-- Handler utils (formatters, etc.)
-- Middleware
-- Tutorials / demos / etc.
-- Anything else relevant - **[gists](https://gist.github.com/) are fine too**!
+# Handlers
 
-If you spot issues with any linked resources, please **contact the relevant authors** to let them know! Thank you! 🙏
+Includes libraries or examples for handlers (see [Writing handlers](./4-Handlers#writing-handlers)), middleware, handler utils (e.g. formatters), etc.:
 
-| Date       | Link                                                              | Description                                                      |
-| :--------- | :---------------------------------------------------------------- | :--------------------------------------------------------------- |
-| -          | [Official Slack channel](https://www.taoensso.com/telemere/slack) | For questions, support, etc.                                     |
-| -          | [GitHub issues](https://github.com/taoensso/telemere/issues)      | For questions, support, bug reports, PRs, etc.                   |
-| 2024-06-12 | [YouTube](https://www.youtube.com/watch?v=uyApiNg6h7Y)            | Los Angeles Clojure Users Group - collaborative learning session |
-| -          | -                                                                 | Your link here? [PRs](../wiki#contributions-welcome) welcome!    |
+| Date | Link | Description                                                   |
+| :--- | :--- | :------------------------------------------------------------ |
+| -    | -    | Your link here? [PRs](../wiki#contributions-welcome) welcome! |
+
+# Learning
+
+Includes videos, tutorials, demo projects, etc.:
+
+| Date       | Link                                                              | Description                                                                                                                          |
+| :--------- | :---------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------- |
+| -          | -                                                                 | Your link here? [PRs](../wiki#contributions-welcome) welcome!                                                                        |
+| -          | [Official Slack channel](https://www.taoensso.com/telemere/slack) | For questions, support, etc.                                                                                                         |
+| -          | [GitHub issues](https://github.com/taoensso/telemere/issues)      | For questions, support, bug reports, PRs, etc.                                                                                       |
+| 2024-06-12 | [YouTube](https://www.youtube.com/watch?v=uyApiNg6h7Y)            | [Los Angeles Clojure Users Group](https://www.meetup.com/los-angeles-clojure-users-group/) collaborative learning session (107 mins) |
+| 2024-04-18 | [YouTube](https://www.youtube.com/watch?v=-L9irDG8ysM)            | Official Telemere announcement demo (24 mins)                                                                                        |

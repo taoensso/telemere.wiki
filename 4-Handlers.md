@@ -1,4 +1,10 @@
-Signal handlers process created signals to **do something with them** (analyse them, write them to console/file/queue/db, etc.).
+Telemere's signal handlers are just **plain functions** that take a signal (map) to **do something with them** (analyse them, write them to console/file/queue/db/etc.).
+
+Here's a simple handler: `(fn [signal] (println signal))`.
+
+A second 0-arg arity will be called when stopping the handler. This is handy for stateful handlers or handlers that need to release resources, e.g.:
+
+`(fn my-handler ([] (my-stop-code)) ([signal] (println signal))`
 
 Telemere includes a number of signal handlers out-the-box, and more may be available via the [community](./8-Community#handlers-and-tools).
 
@@ -45,7 +51,7 @@ Note that handler middleware in particular is an often overlooked but powerful f
 
 ## Handler-specific opts
 
-Handler-specific opts are specified when calling a particular **handler constructor** (like [`handler:console`](https://cljdoc.org/d/com.taoensso/telemere/CONSOLE/api/taoensso.telemere#handler:console)) - and documented by the constructor.
+Handler-specific opts are specified when calling a particular **handler constructor** (like [`handler:console`](https://cljdoc.org/d/com.taoensso/telemere/CURRENT/api/taoensso.telemere#handler:console)) - and documented by the constructor.
 
 Note that it's common for Telemere handlers to be customized by providing *Clojure/Script functions* to the relevant handler constructor call.
 
